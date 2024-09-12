@@ -5,11 +5,7 @@
     * [Struktur Program](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#struktur-program)
       * [Header File](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#header-file)
       * [Fungsi `main()`](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#fungsi-main)
-      * Whitespace
-      * Statement
-   * Komentar
-      * Komentar Single-Line
-      * Komentar Multi-Line
+      * [Statement](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#statement)
 * Variabel
     * Pengenalan Variabel
     * Deklarasi dan Definisi Variabel
@@ -78,4 +74,16 @@ Dalam bahasa C++, fungsi `main()` adalah fungsi utama. Hal ini dikarenakan eksek
 * Baris 4 menunjukkan nama dari fungsi dan tipe return dari fungsi tersebut. int merupakan tipe return dari fungsi yang bernama `main()`. Kemudian terdapat tanda `{` yang menandakan awal pembuka dari fungsi `main()`.
 * Baris 5-6 merupakan tubuh dari fungsi `main()`.
 * Baris 7 terdapat tanda `}` yang menandakan akhir dari fungsi `main()`. Pada dasarnya, tubuh dari sebuah fungsi berada di antara tanda `{ }`.
+
+### Statement
+Di dalam fungsi `main()`, terdapat dua statement yang ditunjukkan pada baris 5 dan 6. Sebagian besar statement diakhiri oleh tanda titik-koma (`;`).
+
+```c
+cout << "Hello Barunmasters!";
+return 0;
+```
+
+Statement pada baris 5 : `cout` (dibaca “see-out”) adalah sebuah objek yang digunakan bersama dengan operator penyisipan (`<<`) untuk menampilkan/mencetak teks. Dalam contoh kita, ini akan mengeluarkan “Hello Barunmasers!”.
+
+Statement pada baris 6 : `return 0` ; untuk mengakhiri program.
 
