@@ -2,9 +2,9 @@
 
 * [Pengenalan Bahasa C](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#pengenalan-bahasa-c)
     * [Program "Hello, Barunmasters!"](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#program-hello-barunmasters)
-    * [Struktur Program](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan/_edit#struktur-program)
-      * [Header File](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan/_edit#header-file)
-      * [Fungsi `main()`](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan/_edit#fungsi-main)
+    * [Struktur Program](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#struktur-program)
+      * [Header File](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#header-file)
+      * [Fungsi `main()`](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#fungsi-main)
       * Whitespace
       * Statement
    * Komentar
