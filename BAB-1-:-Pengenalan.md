@@ -26,6 +26,13 @@
     * Output Dasar
        * Fungsi `cout`
     * Input Dasar
-       * Fungsi `Cin`
+       * Fungsi `cin`
+* Operator
+    * Operator Assignment
+    * Operator Aritmatika
+    * Operator Incerement dan Decrement
+    * Operator Relasional
+    * Operator Logika
+    * Operator Gabungan
 
 
