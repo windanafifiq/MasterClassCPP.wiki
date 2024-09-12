@@ -1,4 +1,4 @@
-# DAFTAR ISI
+## DAFTAR ISI
 
 * Pengenalan Bahasa C++
     * Statement
@@ -34,5 +34,7 @@
     * Operator Relasional
     * Operator Logika
     * Operator Gabungan
+
+# Pengenalan Bahasa C++
 
 
