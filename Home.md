@@ -3,7 +3,6 @@
 ## **BAB 1 : Pengenalan** 
 
 * Pengenalan Bahasa C++
-* Keyword dan Identifier
 * Variabel, Konstanta, dan Literal
 * Tipe data
 * Operator
