@@ -1,6 +1,6 @@
 # DAFTAR ISI
 
-**BAB 1 : Pengenalan** 
+## **BAB 1 : Pengenalan** 
 
 * Pengenalan Bahasa C++
 * Keyword dan Identifier
@@ -8,12 +8,12 @@
 * Tipe data
 * Operator
 
-**BAB 2 : Percabangan**
+## **BAB 2 : Percabangan**
 
 * Percabangan If, If-Else, If-Else if
 * Percabangan Switch Case
 
-**BAB 3 : Perulangan, Array, dan String**
+## **BAB 3 : Perulangan, Array, dan String**
 
 * Perulangan While
 * Perulangan For
