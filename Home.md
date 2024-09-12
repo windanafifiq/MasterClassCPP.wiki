@@ -5,6 +5,7 @@
 * Pengenalan Bahasa C++
 * Variabel, Konstanta, dan Literal
 * Tipe data
+* Input dan Output Dasar
 * Operator
 
 ### **BAB 2 : Percabangan**
