@@ -1,4 +1,4 @@
-## DAFTAR ISI
+# DAFTAR ISI
 
 * [Pengenalan Bahasa C](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#pengenalan-bahasa-c)
     * [Program "Hello, Barunmasters!"](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#program-hello-barunmasters)
