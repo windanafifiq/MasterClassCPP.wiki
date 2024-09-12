@@ -22,4 +22,10 @@
     * Tipe Bilangan Bulat (integer)
     * Tipe Bilangan Real (floating)
     * Tipe Karakter
+* Input dan Output Dasar
+    * Output Dasar
+       * Fungsi `cout`
+    * Input Dasar
+       * Fungsi `Cin`
+
 
