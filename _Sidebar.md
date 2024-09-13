@@ -1,4 +1,4 @@
-# [HOME](Home)
+# [HOME](https://github.com/windanafifiq/MasterClassCPP/wiki)
 
 # [BAB 1 : Pengenalan](BAB-1-Pengenalan)
 # [BAB 2 : Percabangan](BAB-2-Percabangan)
