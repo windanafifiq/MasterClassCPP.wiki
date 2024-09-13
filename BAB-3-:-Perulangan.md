@@ -1,5 +1,4 @@
 #  DAFTAR ISI
-* [Intermezzo](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-3-%3A-Perulangan-dan-Array#intermezzo)
 * [Perulangan](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-3-%3A-Perulangan-dan-Array#perulangan)
   * [Perulangan While](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-3-%3A-Perulangan-dan-Array#perulangan-while)
   * [Perulangan Do-While](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-3-%3A-Perulangan-dan-Array#perulangan-do-while)
@@ -9,26 +8,6 @@
    * [Break](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-3-%3A-Perulangan-dan-Array#break)
    * [Continue](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-3-%3A-Perulangan-dan-Array#continue)
 * [Infinite Loop](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-3-%3A-Perulangan-dan-Array#infinite-loop)
-
-# Intermezzo
-
-Coba kalian buat sebuah program yang bisa mencetak nama kalian masing-masing sebanyak 5 kali.
-
-```c
-#include <iostream>
-using namespace std;
-
-int main() {
-   cout << "Ryomen Sukuna" << endl;
-   cout << "Ryomen Sukuna" << endl;
-   cout << "Ryomen Sukuna" << endl;
-   cout << "Ryomen Sukuna" << endl;
-   cout << "Ryomen Sukuna" << endl;
-   return 0;
-}
-```
-
-Masih dikit ya? Coba bikin agar bisa nampilin 10 nama atau 100 nama, pasti kodenya bakal panjang banget kan? Nah oleh karenanya ada sebuah cara agar kodenya ga perlu panjang-panjang. Ada yang tau pakai apa??
 
 # Perulangan
 Perulangan atau Looping memungkinkan kita untuk mengeksekusi potongan kode berulang-ulang hingga mencapai suatu kondisi. Ada 3 jenis perulangan dalam C++ yaitu `while`, `do-while`, dan `for`.
