@@ -12,10 +12,7 @@
     * [Pengisian Nilai Variabel](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#pengisian-nilai-variabel)
     * [Mendefinisikan Variabel Konstan](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#mendefinisikan-variabel-konstan)
     * [Menggunakan #define](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#menggunakan-define)
-* Tipe Data Dasar
-    * Tipe Bilangan Bulat (integer)
-    * Tipe Bilangan Real (floating)
-    * Tipe Karakter
+* [Tipe Data Dasar](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#tipe-data-dasar)
 * Input dan Output Dasar
     * Output Dasar
        * Fungsi `cout`
@@ -170,4 +167,28 @@ int main()
     double y = konstDouble;  
 }  
 ```
+
+# Tipe Data Dasar
+
+Berikut merupakan tipe-tipe data dasar yang ada dalam C++
+
+| Tipe Data | Size        | Deskripsi                                             |
+|-----------|-------------|-------------------------------------------------------|
+| boolean   | 1 byte      | Menyimpan Value True or False                         |
+| char      | 1 byte      | Menyimpan Value karakter/huruf/angka atau ASCII values|
+| int       | 2 or 4 bytes| Menyimpan bilangan tanpa koma                         |
+| float     | 4 bytes | Menyimpan angka pecahan, yang mengandung satu desimal atau lebih. Cukup untuk menyimpan 6-7 digit desimal|
+| double    | 8 bytes |Menyimpan angka pecahan, yang mengandung satu desimal atau lebih. Cukup untuk menyimpan 15 digit desimal|
+
+Contoh Penerapan : 
+
+```c
+int a = 5;               // Integer (whole number)
+float b = 5.99;     // Floating point number
+double c = 9.98;   // Floating point number
+char d = 'D';         // Character
+bool e = true;       // Boolean
+string f = "Hello";     // String
+```
+
 
