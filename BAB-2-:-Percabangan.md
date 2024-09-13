@@ -6,6 +6,7 @@
   * [Percabangan if-else if](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-2-%3A-Percabangan#percabangan-if-else-if)
   * [Percabangan switch-case](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-2-%3A-Percabangan#percabangan-switch-case)
   * [Operator Kondisional ( ?: )](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-2-%3A-Percabangan#operator-kondisional--)
+* [Latihan Soal]
   
 # Percabangan
 
@@ -230,4 +231,44 @@ int main() {
 
 return 0;
 }
+```
+
+# Latihan Soal
+
+Pak Haechan adalah seorang guru muda yang penuh semangat di sebuah SMP di pelosok. Sebagai lulusan Institut Teknologi ternama, Pak Haechan tidak hanya ingin mengajar dengan cara biasa. Ia ingin membuat pembelajaran lebih modern dengan teknologi yang ia kuasai.
+
+Suatu hari, Pak Haechan mendapatkan ide brilian, Ia ingin membuat program yang dapat membantu menilai pekerjaan siswa dengan cepat dan akurat. Tujuannya adalah agar setiap kali Pak Haechan memasukkan nilai ujian siswa, program tersebut secara otomatis menampilkan indeks nilai seperti A, B, C, D, atau E.
+
+Pak Haechan ingin indeks nilai diberikan berdasarkan kriteria berikut:
+
+A = 85 - 100
+
+B = 70 - 84
+
+C = 55 - 69
+
+D = 40 - 54
+
+E = 40
+
+Namun, ada satu masalah yaitu Pak Haechan belum sempat membuat program ini karena dia masih memiliki pekerjaan yang sangat menumpuk dan harus dikerjakan secepatnya. Sebagai seorang murid yang memiliki minat terhadap hal-hal yang berbau programming, kamu yang mendengar kabar tersebut ingin sekali membantu Pak Haechan (siapa tahu dapat nilai tambahan dari pak haechan kan). Bantulah Pak Haechan membuat programnya bisa berjalan dengan baik!!
+
+Contoh Input 1
+```
+92
+```
+
+Contoh Output 1
+```
+A
+```
+
+Contoh Output 2
+```
+23
+```
+
+Contoh Output 2
+```
+E
 ```
