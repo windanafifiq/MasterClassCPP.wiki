@@ -15,6 +15,5 @@
 
 ### **BAB 3 : Perulangan dan Array**
 
-* Perulangan While
-* Perulangan For
-* Pengertian Array
+* Perulangan
+* Array
