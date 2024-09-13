@@ -13,18 +13,14 @@
     * [Mendefinisikan Variabel Konstan](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#mendefinisikan-variabel-konstan)
     * [Menggunakan #define](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#menggunakan-define)
 * [Tipe Data Dasar](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#tipe-data-dasar)
-* Input dan Output Dasar
-    * Output Dasar
-       * Fungsi `cout`
-    * Input Dasar
-       * Fungsi `cin`
-* Operator
-    * Operator Assignment
-    * Operator Aritmatika
-    * Operator Incerement dan Decrement
-    * Operator Relasional
-    * Operator Logika
-    * Operator Gabungan
+* [Input dan Output Dasar](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#input-dan-output-dasar)
+    * [Output Dasar](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#output-dasar)
+    * [Input Dasar](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#input-dasar)
+* [Operator](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#operator)
+    * [Operator Aritmatika](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#operator-aritmatika)
+    * [Operator Assignment](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#operator-assignment)
+    * [Operator Perbandingan](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#operator-perbandingan)
+    * [Operator Logika](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan/_edit#operator-logika)
 
 # Pengenalan Bahasa C++
 
@@ -191,4 +187,119 @@ bool e = true;       // Boolean
 string f = "Hello";     // String
 ```
 
+# Input dan Output Dasar
 
+## Output Dasar
+
+Seperti yang sudah kita ketahui di subbab sebelumnya, untuk mencetak output pada layar/konsol, bisa menggunakan `cout` yang diikuti oleh operator `<<`.
+
+```c
+#include <iostream>
+using namespace std;
+
+int main() {
+  cout << "Hello Barunmasters!";
+  return 0;
+}
+```
+
+Maka outputnya : 
+
+```
+Hello, Barunmasters! 
+```
+
+Untuk menambah baris/newline kalian bisa menggunakan `\n`
+
+```c
+#include <iostream>
+using namespace std;
+
+int main() {
+  cout << "Hello Barunmasters! \n";
+  cout << "We learning C++";
+  return 0;
+}
+```
+
+Atau bisa juga menggunakan manipulator `endl`
+
+```c
+#include <iostream>
+using namespace std;
+
+int main() {
+  cout << "Hello Barunmasters!" << endl;
+  cout << "We learning C++";
+  return 0;
+}
+```
+
+## Input Dasar
+
+Umumnya kita melakukan input untuk menerima data/nilai dari user. Kemudian, data/nilai tersebut akan dimasukkan pada variabel yang akan diproses kemudian. Untuk melakukan input dari keyboard fungsi yang digunakan adalah fungsi `cin` yang diikuti oleh operator (`>>`)
+
+Pada contoh berikut, user dapat memasukkan sebuah angka, yang disimpan dalam variabel x. Kemudian kita mencetak nilai x:
+
+```c
+#include <iostream>
+using namespace std;
+
+int main() {
+  int x; 
+  cout << "Ketikkan sebuah angka: "; //Ketikkan angka dan tekan enter
+  cin >> x; // Mendapatkan input user dari keyboard
+  cout << "Angka yang kamu ketikkan adalah: " << x; // Menampilkan value input dari user
+}
+```
+
+# Operator 
+
+## Operator Aritmatika
+
+| Operator   | Nama        | Deskripsi          | Contoh   |
+|:----------:|:-----------:|--------------------|:--------:|
+|+         |Penjumlahan    |Menjumlahkan 2 value|   x + y    |
+|-         |Pengurangan    |Mengurangi 1 value dari yang lain|   x - y    |
+|*         |Perkalian    |Mengalikan 2 value |   x * y    |
+|/         |Pembagian    |Membagi satu nilai dengan nilai lainnya |   x / y    |
+|%         |Modulus    |Mengembalikan sisa pembagian |   x % y    |
+|++         |Increment    |Meningkatkan nilai variabel sebesar 1 |   ++x   |
+|--         |Decrement    |Mengurangi nilai variabel sebesar 1 |   --x   |
+
+
+## Operator Assignment
+
+| Operator   | Contoh        | Sama seperti     |
+|:----------:|:-----------:|:--------------------:|
+| =   | x = 5        | x = 5     |
+| +=   | x += 5        | x = x + 5     |
+| -=   | x -= 5        | x = x - 5     |
+| *=   | x *= 5        | x = x * 5     |
+| /=   | x /= 5        | x = x / 5     |
+| %=   | x %= 5        | x = x % 5     |
+| &=   | x &= 5        | x = x & 5     |
+| ^=   | x ^= 5        | x = x ^ 5     |
+| >>=   | x >>= 5        | x = x >> 5     |
+| <<=   | x <<= 5        | x = x << 5     |
+
+## Operator Perbandingan
+
+| Operator   | Nama        | Contoh     |
+|:----------:|:-----------:|:--------------------:|
+| ==   | Sama Dengan        | x == y    |
+| !=   | Bukan Sama Dengan        | x != y     |
+| >   | Lebih Besar Dengan        | x > y     |
+| <   | Lebih Kecil Dengan        | x < y     |
+| >=   | Lebih Dari Sama Dengan       | x >= y     |
+| <=   | Kurang Dari Sama Dengan        | x <= y     |
+
+## Operator Logika
+
+Operator Logika digunakan untuk melakukan tes pada kondisi/ekspresi, apakah kondisi tersebut benar atau salah. Operator logika hanya akan menghasilkan nilai TRUE (jika benar) atau FALSE (jika salah). TRUE direpresentasikan oleh angka 1, sedangkan FALSE oleh angka 0.
+
+| Operator   | Simbol       | Deskripsi     | Nilai Kebenaran |
+|:----------:|:-----------:|--------------------|:------:|
+| Logical NOT   | !       | Operator NOT digunakan untuk membalikkan kondisi, TRUE menjadi FALSE dan FALSE menjadi TRUE.    | `!1 = 0` <br> `!0 = 1` |
+| Logical AND   | &&       | Operator AND akan menghasilkan nilai TRUE jika kedua operan mempunyai nilai TRUE.    | `1 && 1 = 1` <br> `0 && 1 = 0` <br> `1 && 0 = 0` <br> `0 && 0 = 0` |
+| Logical OR   |  \|\|     | Operator OR akan menghasilkan nilai TRUE jika salah satu operan mempunyai nilai TRUE.    | `1 \|\| 1 = 1` <br> `0 \|\| 1 = 1` <br> `1 \|\| 0 = 1` <br> `0 \|\| 0 = 0` |
