@@ -11,7 +11,8 @@
 * [Infinite Loop](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-3-%3A-Perulangan-dan-Array#infinite-loop)
 
 # Intermezzo
-## Coba kalian buat sebuah program yang bisa mencetak nama kalian masing-masing sebanyak 5 kali.
+
+Coba kalian buat sebuah program yang bisa mencetak nama kalian masing-masing sebanyak 5 kali.
 
 ```c
 #include <iostream>
