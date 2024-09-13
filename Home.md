@@ -3,7 +3,7 @@
 ### **BAB 1 : Pengenalan** 
 
 * Pengenalan Bahasa C++
-* Variabel, Konstanta, dan Literal
+* Variabel dan Konstanta
 * Tipe data
 * Input dan Output Dasar
 * Operator
@@ -13,9 +13,8 @@
 * Percabangan If, If-Else, If-Else if
 * Percabangan Switch Case
 
-### **BAB 3 : Perulangan, Array, dan String**
+### **BAB 3 : Perulangan dan Array**
 
 * Perulangan While
 * Perulangan For
 * Pengertian Array
-* Pengertian String
