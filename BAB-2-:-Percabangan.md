@@ -251,7 +251,7 @@ D = 40 - 54
 
 E = < 40
 
-Namun, ada satu masalah yaitu Pak Haechan belum sempat membuat program ini karena dia masih memiliki pekerjaan yang sangat menumpuk dan harus dikerjakan secepatnya. Sebagai seorang murid yang memiliki minat terhadap hal-hal yang berbau programming, kamu yang mendengar kabar tersebut ingin sekali membantu Pak Haechan (siapa tahu dapat nilai tambahan dari pak haechan kan). Bantulah Pak Haechan membuat programnya bisa berjalan dengan baik!!
+Namun, ada satu masalah yaitu Pak Haechan belum sempat membuat program ini karena dia masih memiliki pekerjaan yang sangat menumpuk dan harus dikerjakan secepatnya. Sebagai seorang murid yang memiliki minat terhadap hal-hal yang berbau programming, kamu yang mendengar kabar tersebut ingin sekali membantu Pak Haechan (siapa tahu dapat nilai tambahan dari Pak Haechan kan). Bantulah Pak Haechan membuat programnya bisa berjalan dengan baik!!
 
 Contoh Input 1
 ```
