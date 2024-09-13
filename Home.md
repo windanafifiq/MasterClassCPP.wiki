@@ -13,7 +13,7 @@
 * Percabangan if, if-else, if-else if
 * Percabangan switch case
 
-### **BAB 3 : Perulangan dan Array**
+### **BAB 3 : Perulangan**
 
 * Perulangan while
 * Perulangan do-while
