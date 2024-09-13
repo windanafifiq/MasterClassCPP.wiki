@@ -6,7 +6,7 @@
       * [Header File](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#header-file)
       * [Fungsi `main()`](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#fungsi-main)
       * [Statement](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#statement)
-* [Variabel](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#variabel)
+* [Variabel dan Konstanta](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#variabel)
     * [Pengenalan Variabel](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#pengenalan-variabel)
     * [Deklarasi dan Definisi Variabel](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#deklarasi-dan-definisi-variabel)
     * [Pengisian Nilai Variabel](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#pengisian-nilai-variabel)
@@ -79,7 +79,7 @@ Statement pada baris 5 : `cout` (dibaca “see-out”) adalah sebuah objek yang 
 
 Statement pada baris 6 : `return 0` ; untuk mengakhiri program.
 
-# Variabel 
+# Variabel dan Konstanta
 
 ## Pengenalan Variabel
 
