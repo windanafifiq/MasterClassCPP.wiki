@@ -6,13 +6,12 @@
       * [Header File](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#header-file)
       * [Fungsi `main()`](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#fungsi-main)
       * [Statement](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#statement)
-* Variabel
-    * Pengenalan Variabel
-    * Deklarasi dan Definisi Variabel
-    * Pengisian Nilai Variabel
-    * Inisialisasi Variabel
-    * Mendefinisikan Variabel Konstan
-    * Menggunakan #define
+* [Variabel](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-%3A-Pengenalan#variabel)
+    * [Pengenalan Variabel](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#pengenalan-variabel)
+    * [Deklarasi dan Definisi Variabel](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#deklarasi-dan-definisi-variabel)
+    * [Pengisian Nilai Variabel](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#pengisian-nilai-variabel)
+    * [Mendefinisikan Variabel Konstan](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#mendefinisikan-variabel-konstan)
+    * [Menggunakan #define](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-1-:-Pengenalan#menggunakan-define)
 * Tipe Data Dasar
     * Tipe Bilangan Bulat (integer)
     * Tipe Bilangan Real (floating)
@@ -86,4 +85,89 @@ return 0;
 Statement pada baris 5 : `cout` (dibaca “see-out”) adalah sebuah objek yang digunakan bersama dengan operator penyisipan (`<<`) untuk menampilkan/mencetak teks. Dalam contoh kita, ini akan mengeluarkan “Hello Barunmasers!”.
 
 Statement pada baris 6 : `return 0` ; untuk mengakhiri program.
+
+# Variabel 
+
+## Pengenalan Variabel
+
+Variabel adalah suatu tempat yang digunakan untuk menampung data atau nilai pada memori yang mempunyai nilai yang dapat berubah–ubah selama proses program. Dalam bahasa C++, variabel menyimpan data/nilai dengan tipe data tertentu. Seperti halnya variabel yang menyimpan suatu angka yang termasuk bilangan bulat (integer).
+
+## Deklarasi dan Definisi Variabel
+
+Untuk mendeklarasikan sebuah variabel syntaxnya sebagai berikut.
+
+```
+<tipe_data> <identifier>
+```
+
+Contoh
+
+```
+int x
+```
+
+Jika ingin mendeklarasikan lebih dari satu variabel dengan tipe yang sama bisa menggunakan separator koma (`,`).
+
+```
+int x, y;
+```
+
+## Pengisian Nilai Variabel
+
+Setelah dideklarasikan, variabel dapat diisi oleh sebuah nilai. Untuk melakukannya, gunakan operator assignment (`simbol =`).
+```
+identifier_variabel = <nilai yang bersesuaian>
+```
+
+Contoh:
+
+```c
+int a, b; 
+a = 1; 
+b = 4; 
+```
+
+Maka dapat diperoleh, variabel x dan y akan mempunyai nilai masing-masing `1` dan `4`.
+
+## Mendefinisikan Variabel Konstan
+
+Variabel juga dapat dibuat konstan nilainya agar tidak dapat berubah/diubah selama program berjalan. Variabel konstan dibuat dengan menambahkan keyword const saat pendefinisian variabel.
+
+```c
+const tipe_data nama_var = <nilai yang bersesuaian>
+```
+
+Perlu diperhatikan bahwa definisi variabel konstan harus disertai inisialisasinya. Contoh:
+
+```c
+const int    konstInt = 10;  
+const double konstDouble = 10.05;
+```
+Segala bentuk perubahan yang dilakukan terhadap variabel konstan akan menghasilkan error.
+
+```c
+const int konstInt = 10;  
+konsInt = 2; // Error
+```
+
+## Menggunakan #define
+
+Cara lainnya yaitu bisa dengan menggunakan `define`, berikut syntaxnya :
+
+```
+#define nama <nilai yang bersesuaian>
+```
+
+Contoh : 
+
+```c
+#define konstInt    10  
+#define konstDouble 10.05  
+  
+int main()  
+{  
+    int    x = konstInt;  
+    double y = konstDouble;  
+}  
+```
 
