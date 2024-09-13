@@ -6,7 +6,7 @@
   * [Percabangan if-else if](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-2-%3A-Percabangan#percabangan-if-else-if)
   * [Percabangan switch-case](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-2-%3A-Percabangan#percabangan-switch-case)
   * [Operator Kondisional ( ?: )](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-2-%3A-Percabangan#operator-kondisional--)
-* [Latihan Soal]
+* [Latihan Soal](https://github.com/windanafifiq/MasterClassCPP/wiki/BAB-2-%3A-Percabangan/#latihan-soal)
   
 # Percabangan
 
