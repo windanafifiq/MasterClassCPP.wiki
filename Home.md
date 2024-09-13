@@ -10,10 +10,13 @@
 
 ### **BAB 2 : Percabangan**
 
-* Percabangan If, If-Else, If-Else if
-* Percabangan Switch Case
+* Percabangan if, if-else, if-else if
+* Percabangan switch case
 
 ### **BAB 3 : Perulangan dan Array**
 
-* Perulangan
-* Array
+* Perulangan while
+* Perulangan do-while
+* Perulangan for
+* Perulangan bersarang (nested)
+* Infinity loop
