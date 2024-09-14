@@ -235,7 +235,7 @@ return 0;
 
 # Latihan Soal
 
-Pak Haechan adalah seorang guru muda yang penuh semangat di salah satu sekolah SMA di kota Surabaya. Sebagai lulusan Institut Teknologi ternama, Pak Haechan tidak hanya ingin mengajar dengan cara biasa, Ia ingin membuat pembelajaran lebih modern dengan teknologi yang ia kuasai.
+Pak Haechan adalah seorang guru muda yang penuh semangat di salah satu sekolah SMA di kota Surabaya. Sebagai lulusan Kampus Teknologi ternama, Pak Haechan tidak hanya ingin mengajar dengan cara biasa, Ia ingin membuat pembelajaran lebih modern dengan teknologi yang ia kuasai.
 
 Suatu hari Pak Haechan mendapatkan ide brilian, Ia ingin membuat program yang dapat membantu menilai pekerjaan siswa dengan cepat dan akurat. Tujuannya adalah agar setiap kali Pak Haechan memasukkan nilai ujian siswa, program tersebut secara otomatis menampilkan indeks nilai seperti A, B, C, D, atau E.
 
