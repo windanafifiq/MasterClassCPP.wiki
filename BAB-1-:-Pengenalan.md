@@ -78,7 +78,17 @@ return 0;
 Statement pada baris 5 : `cout` (dibaca “see-out”) adalah sebuah objek yang digunakan bersama dengan operator penyisipan (`<<`) untuk menampilkan/mencetak teks. Dalam contoh kita, ini akan mengeluarkan “Hello Barunmasers!”.
 
 Statement pada baris 6 : `return 0` ; untuk mengakhiri program.
+<br><br>
+**Funfact dikit, kalian bisa loh menulis kode tanpa harus menggunakan `using namespace std`, berikut kodenya :** 
 
+```c
+#include <iostream>
+
+int main() {
+  std::cout << "Hello Barunmasters!";
+  return 0;
+}
+```
 # Variabel dan Konstanta
 
 ## Pengenalan Variabel
